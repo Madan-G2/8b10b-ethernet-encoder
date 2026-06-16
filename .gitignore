@@ -1,0 +1,23 @@
+# VCS simulation build artifacts
+simv
+simv.daidir/
+csrc/
+ucli.key
+*.key
+default.svf
+sv_vcs
+sss
+
+# Waveform files (large binary) — s26p287.vcd is tracked intentionally
+*.fsdb
+
+# Synopsys DC artifacts
+alib-52/
+command.log
+*.log
+*.svf
+
+# OS / editor
+.DS_Store
+*.swp
+*~

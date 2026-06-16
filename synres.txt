@@ -1,0 +1,771 @@
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid this.
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version V-2023.12-SP5 for linux64 - Jul 16, 2024 
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Initializing...
+Current time:       Wed May  6 15:47:01 2026
+Hostname:           coe-ee-cad30.sjsuad.sjsu.edu
+CPU Model:          Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz
+CPU Details:        Cores = 16 : Sockets = 1 : Cache Size = 16384 KB : Freq = 4.60 GHz
+OS:                 Linux 5.14.0-570.35.1.el9_6.x86_64
+RAM:                 15 GB (Free   3 GB)
+Swap:                 7 GB (Free   6 GB)
+Work Filesystem:    /home/018222256@SJSUAD.SJSU.EDU mounted to coe-ee-pool.sjsuad.sjsu.edu:/export/users/018222256
+Tmp Filesystem:     / mounted to /dev/mapper/rhel-root
+Work Disk:          963 GB (Free 707 GB)
+Tmp Disk:            69 GB (Free  52 GB)
+
+CPU Load: 6%, Ram Free: 3 GB, Swap Free: 6 GB, Work Disk Free: 707 GB, Tmp Disk Free: 52 GB
+set link_library {/home/morris/FreePDK45/osu_soc/lib/files/gscl45nm.db /apps/synopsys/PrimeTimeNew/pts/Q-2019.12/libraries/syn/dw_foundation.sldb}
+/home/morris/FreePDK45/osu_soc/lib/files/gscl45nm.db /apps/synopsys/PrimeTimeNew/pts/Q-2019.12/libraries/syn/dw_foundation.sldb
+set target_library {/home/morris/FreePDK45/osu_soc/lib/files/gscl45nm.db}
+/home/morris/FreePDK45/osu_soc/lib/files/gscl45nm.db
+suppress_message { UID-401 VER-130 }
+read_sverilog E1000X.sv
+Loading db file '/home/morris/FreePDK45/osu_soc/lib/files/gscl45nm.db'
+Loading db file '/apps/synopsys/PrimeTimeNew/pts/Q-2019.12/libraries/syn/dw_foundation.sldb'
+Loading db file '/apps/synopsys/dc_compiler_2023_V/syn/V-2023.12-SP5/libraries/syn/gtech.db'
+Loading db file '/apps/synopsys/dc_compiler_2023_V/syn/V-2023.12-SP5/libraries/syn/standard.sldb'
+  Loading link library 'gscl45nm'
+  Loading link library 'gtech'
+Loading sverilog file '/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv
+
+Inferred memory devices in process
+	in routine tx_fifo line 136 in file
+		'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       mem_reg       | Flip-flop |  144  |  Y  | N  | N  | N  | N  | N  | N  |
+|     wr_ptr_reg      | Flip-flop |   5   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine tx_fifo line 145 in file
+		'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      dout_reg       | Flip-flop |   9   |  Y  | N  | N  | N  | N  | N  | N  |
+|     rd_ptr_reg      | Flip-flop |   5   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|   tx_fifo/150    |   16   |    9    |      4       |
+======================================================
+
+Statistics for case statements in always block at line 194 in file
+	'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           203            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 212 in file
+	'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           214            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 226 in file
+	'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           234            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine pcs_tx_fsm line 194 in file
+		'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     tx_even_reg     | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|      state_reg      | Flip-flop |   3   |  Y  | N  | N  | N  | N  | N  | N  |
+|     rd_reg_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Warning:  /home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv:348: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+
+Statistics for case statements in always block at line 304 in file
+	'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           306            |    auto/auto     |
+|           315            |    auto/auto     |
+===============================================
+Warning:  /home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv:375: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  /home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv:387: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+
+Statistics for case statements in always block at line 364 in file
+	'/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           366            |    auto/auto     |
+|           378            |    auto/auto     |
+===============================================
+Presto compilation completed successfully.
+Current design is now '/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X.db:E1000X'
+Loaded 6 designs.
+Current design is 'E1000X'.
+E1000X tx_fifo pcs_tx_fsm encoder_8b10b encode_5b6b encode_3b4b
+current_design E1000X
+Current design is 'E1000X'.
+{E1000X}
+create_clock Clk -name Clk -period 4.667
+1
+set_propagated_clock Clk
+Information: set_input_delay values are added to the propagated clock skew. (TIM-113)
+1
+set_clock_uncertainty 0.25 Clk
+1
+set_propagated_clock Clk
+Information: set_input_delay values are added to the propagated clock skew. (TIM-113)
+1
+set_output_delay 0.3 -clock Clk [all_outputs]
+1
+set all_inputs_wo_rst_Clk [remove_from_collection [remove_from_collection [all_inputs] [get_port Clk]] [get_port Reset]]
+{TX_EN Din[7] Din[6] Din[5] Din[4] Din[3] Din[2] Din[1] Din[0]}
+set_driving_cell -lib_cell NAND2X1 $all_inputs_wo_rst_Clk
+1
+set_input_delay 0.4 -clock Clk $all_inputs_wo_rst_Clk
+1
+set_output_delay 0.4 -clock Clk [all_outputs]
+1
+set_fix_hold [ get_clocks Clk ]
+1
+set_output_delay 0.3 -clock Clk [all_outputs]
+1
+set_max_delay 4.667 -from [all_inputs] -to [all_outputs]
+1
+check_design
+ 
+****************************************
+check_design summary:
+Version:     V-2023.12-SP5
+Date:        Wed May  6 15:47:01 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      1
+    Constant outputs (LINT-52)                                      1
+
+Cells                                                               3
+    Cells do not drive (LINT-1)                                     2
+    Nets connected to multiple pins on same cell (LINT-33)          1
+
+Nets                                                                1
+    Unloaded nets (LINT-2)                                          1
+--------------------------------------------------------------------------------
+
+Warning: In design 'tx_fifo', cell 'C403' does not drive any nets. (LINT-1)
+Warning: In design 'tx_fifo', cell 'C413' does not drive any nets. (LINT-1)
+Warning: In design 'E1000X', net 'fifo_full' driven by pin 'u_fifo/full' has no loads. (LINT-2)
+Warning: In design 'E1000X', the same net is connected to more than one pin on submodule 'u_fifo'. (LINT-33)
+   Net 'TX_EN' is connected to pins 'wr_en', 'din[8]''.
+Warning: In design 'pcs_tx_fsm', output port 'code_valid' is connected directly to 'logic 1'. (LINT-52)
+1
+compile_ultra
+Information: Performing leakage power optimization. (PWR-850)
+CPU Load: 6%, Ram Free: 3 GB, Swap Free: 6 GB, Work Disk Free: 707 GB, Tmp Disk Free: 52 GB
+Alib files are up-to-date.
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | V-2023.12-DWBB_202312.5 |     *     |
+| Licensed DW Building Blocks        | Q-2019.12-DWBB_201912.0 |     *     |
+============================================================================
+
+====================================================================================================
+| Flow Information                                                                                 |
+----------------------------------------------------------------------------------------------------
+| Flow         | Design Compiler WLM                                                               |
+| Command Line | compile_ultra                                                                     |
+====================================================================================================
+| Design Information                                      | Value                                  |
+====================================================================================================
+| Number of Scenarios                                     | 0                                      |
+| Leaf Cell Count                                         | 586                                    |
+| Number of User Hierarchies                              | 5                                      |
+| Sequential Cell Count                                   | 168                                    |
+| Macro Count                                             | 0                                      |
+| Number of Power Domains                                 | 0                                      |
+| Number of Path Groups                                   | 2                                      |
+| Number of VT Class                                      | 0                                      |
+| Number of Clocks                                        | 1                                      |
+| Number of Dont Touch Cells                              | 171                                    |
+| Number of Dont Touch Nets                               | 0                                      |
+| Number of Size Only Cells                               | 0                                      |
+| Design with UPF Data                                    | false                                  |
+====================================================================================================
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 5 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'E1000X'
+
+Loaded alib file './alib-52/gscl45nm.db.alib'
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy u_fifo before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_fsm before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_enc before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_enc/u_5b6b before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_enc/u_3b4b before Pass 1 (OPT-776)
+Information: Ungrouping 5 of 6 hierarchies before Pass 1 (OPT-775)
+CPU Load: 6%, Ram Free: 3 GB, Swap Free: 6 GB, Work Disk Free: 707 GB, Tmp Disk Free: 52 GB
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'E1000X'
+Information: Added key list 'DesignWare' to design 'E1000X'. (DDB-72)
+Information: The register 'u_fifo/rd_ptr_reg[0]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[0]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fsm/state_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fsm/state_reg[1]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/rd_ptr_reg[1]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/rd_ptr_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/rd_ptr_reg[3]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/rd_ptr_reg[4]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[1]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[3]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[4]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[5]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[6]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[7]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/dout_reg[8]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_fifo/mem_reg[0][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][0]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][5]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][6]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][7]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[0][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[4][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[2][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[6][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[8][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[12][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[10][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[14][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[1][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[5][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[3][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[7][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[9][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[13][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[11][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/mem_reg[15][8]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/wr_ptr_reg[4]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/wr_ptr_reg[3]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/wr_ptr_reg[2]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/wr_ptr_reg[1]' will be removed. (OPT-1207)
+Information: The register 'u_fifo/wr_ptr_reg[0]' will be removed. (OPT-1207)
+Information: The register 'u_fsm/tx_even_reg' will be removed. (OPT-1207)
+CPU Load: 6%, Ram Free: 3 GB, Swap Free: 6 GB, Work Disk Free: 707 GB, Tmp Disk Free: 52 GB
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+Information: There is no timing violation in design E1000X. Delay-based auto_ungroup will not be performed. (OPT-780)
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+
+  Beginning Constant Register Removal
+  -----------------------------------
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+
+
+  Beginning Design Rule Fixing  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    0:00:01      33.8      0.00       0.0      12.6                            139.6658      0.00  
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+  Global Optimization (Phase 31)
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+
+                                  TOTAL                                                            
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE   MIN DELAY 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER      COST    
+  --------- --------- --------- --------- --------- ------------------------- --------- -----------
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      48.3      0.00       0.0       2.2                            221.7358      0.00  
+    0:00:01      42.7      0.00       0.0       2.2                            214.7692      0.00  
+    0:00:01      42.7      0.00       0.0       2.2                            214.7692      0.00  
+    0:00:01      42.7      0.00       0.0       2.2                            214.7692      0.00  
+    0:00:01      42.7      0.00       0.0       2.2                            214.7692      0.00  
+    0:00:01      42.7      0.00       0.0       2.2                            214.7692      0.00  
+    0:00:01      42.7      0.00       0.0       2.2                            214.7692      0.00  
+CPU Load: 6%, Ram Free: 3 GB, Swap Free: 6 GB, Work Disk Free: 707 GB, Tmp Disk Free: 52 GB
+Loading db file '/home/morris/FreePDK45/osu_soc/lib/files/gscl45nm.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+CPU Load: 6%, Ram Free: 3 GB, Swap Free: 6 GB, Work Disk Free: 707 GB, Tmp Disk Free: 52 GB
+Information: Total number of MV cells in the design.
+----------------------------------------------------------------------------------------------------
+ MV Cells                                           Total Number                                   
+----------------------------------------------------------------------------------------------------
+ Level Shifter:                                     0                                             
+ Enable Level Shifter:                              0                                             
+ Isolation Cell:                                    0                                             
+ Retention Cell:                                    0                                             
+ Retention Clamp Cell:                              0                                             
+ Switch Cell:                                       0                                             
+ Always-On Cell:                                    0                                             
+ Repeater Cell:                                     0                                             
+
+----------------------------------------------------------------------------------------------------
+Unmapped MV Cells 
+----------------------------------------------------------------------------------------------------
+0 Isolation Cells are unmapped 
+0 Retention Clamp Cells are unmapped 
+----------------------------------------------------------------------------------------------------
+1
+create_clock Clk -name Clk -period 6.667
+1
+update_timing
+Information: Updating design information... (UID-85)
+1
+report_timing -max_paths 5
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : E1000X
+Version: V-2023.12-SP5
+Date   : Wed May  6 15:47:02 2026
+****************************************
+
+Operating Conditions: typical   Library: gscl45nm
+Wire Load Model Mode: top
+
+  Startpoint: Reset (input port)
+  Endpoint: Dout[3] (output port clocked by Clk)
+  Path Group: Clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 r
+  Reset (in)                               0.00       0.00 r
+  U15/Y (OR2X1)                            0.05       0.05 r
+  U16/Y (INVX1)                            0.03       0.07 f
+  U22/Y (AOI22X1)                          0.04       0.11 r
+  U12/Y (BUFX2)                            0.03       0.14 r
+  U23/Y (INVX1)                            0.01       0.16 f
+  Dout[3] (out)                            0.00       0.16 f
+  data arrival time                                   0.16
+
+  max_delay                                4.67       4.67
+  clock uncertainty                       -0.25       4.42
+  output external delay                   -0.30       4.12
+  data required time                                  4.12
+  -----------------------------------------------------------
+  data required time                                  4.12
+  data arrival time                                  -0.16
+  -----------------------------------------------------------
+  slack (MET)                                         3.96
+
+
+  Startpoint: Reset (input port)
+  Endpoint: Dout[1] (output port clocked by Clk)
+  Path Group: Clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 r
+  Reset (in)                               0.00       0.00 r
+  U15/Y (OR2X1)                            0.05       0.05 r
+  U16/Y (INVX1)                            0.03       0.07 f
+  U19/Y (AOI22X1)                          0.03       0.10 r
+  U11/Y (BUFX2)                            0.03       0.14 r
+  U20/Y (INVX1)                            0.01       0.15 f
+  Dout[1] (out)                            0.00       0.15 f
+  data arrival time                                   0.15
+
+  max_delay                                4.67       4.67
+  clock uncertainty                       -0.25       4.42
+  output external delay                   -0.30       4.12
+  data required time                                  4.12
+  -----------------------------------------------------------
+  data required time                                  4.12
+  data arrival time                                  -0.15
+  -----------------------------------------------------------
+  slack (MET)                                         3.97
+
+
+  Startpoint: Reset (input port)
+  Endpoint: Dout[5] (output port clocked by Clk)
+  Path Group: Clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 r
+  Reset (in)                               0.00       0.00 r
+  U17/Y (OR2X1)                            0.04       0.04 r
+  U18/Y (INVX1)                            0.02       0.06 f
+  Dout[5] (out)                            0.00       0.06 f
+  data arrival time                                   0.06
+
+  max_delay                                4.67       4.67
+  clock uncertainty                       -0.25       4.42
+  output external delay                   -0.30       4.12
+  data required time                                  4.12
+  -----------------------------------------------------------
+  data required time                                  4.12
+  data arrival time                                  -0.06
+  -----------------------------------------------------------
+  slack (MET)                                         4.06
+
+
+  Startpoint: Reset (input port)
+  Endpoint: Dout[4] (output port clocked by Clk)
+  Path Group: Clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 r
+  Reset (in)                               0.00       0.00 r
+  U17/Y (OR2X1)                            0.04       0.04 r
+  U18/Y (INVX1)                            0.02       0.06 f
+  Dout[4] (out)                            0.00       0.06 f
+  data arrival time                                   0.06
+
+  max_delay                                4.67       4.67
+  clock uncertainty                       -0.25       4.42
+  output external delay                   -0.30       4.12
+  data required time                                  4.12
+  -----------------------------------------------------------
+  data required time                                  4.12
+  data arrival time                                  -0.06
+  -----------------------------------------------------------
+  slack (MET)                                         4.06
+
+
+  Startpoint: Reset (input port)
+  Endpoint: Dout[2] (output port clocked by Clk)
+  Path Group: Clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 r
+  Reset (in)                               0.00       0.00 r
+  U17/Y (OR2X1)                            0.04       0.04 r
+  U18/Y (INVX1)                            0.02       0.06 f
+  Dout[2] (out)                            0.00       0.06 f
+  data arrival time                                   0.06
+
+  max_delay                                4.67       4.67
+  clock uncertainty                       -0.25       4.42
+  output external delay                   -0.30       4.12
+  data required time                                  4.12
+  -----------------------------------------------------------
+  data required time                                  4.12
+  data arrival time                                  -0.06
+  -----------------------------------------------------------
+  slack (MET)                                         4.06
+
+
+1
+write -hierarchy -format verilog -output E1000X_gates.v
+Writing verilog file '/home/018222256@SJSUAD.SJSU.EDU/ee287/project/E1000X_gates.v'.
+Warning: Changed wire name Dout[9] to Dout_9 in module E1000X.  Please use the change_names command to make the correct changes before invoking the verilog writer. (VO-2)
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+1
+quit
+
+Memory usage for this session 132 Mbytes.
+Memory usage for this session including child processes 132 Mbytes.
+CPU usage for this session 2 seconds ( 0.00 hours ).
+Elapsed time for this session 3 seconds ( 0.00 hours ).
+
+Thank you...
